@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مَدَار — متجر المنتجات المادية العصرية</title>
+  <meta name="description" content="متجر مَدَار الإلكتروني: تشكيلة منتقاة من الصوتيات، الإضاءة المكتبية، الحقائب اليومية، وأدوات القهوة المختصة بتصاميم عصرية وشحن سريع ودفع آمن." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="announcement-bar" class="announcement-bar" role="region" aria-label="إعلان المتجر">
+    <div class="container announcement-inner">
+      <span>شحن قياسي مجاني للطلبات فوق <strong>100$</strong> — استخدم كود <button type="button" class="inline-code-btn" data-copy-code="MADAR10">MADAR10</button> لخصم 10%</span>
+      <a href="/orders" data-link class="announcement-link">تتبع طلبك</a>
+    </div>
+  </div>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main id="app" class="site-main" tabindex="-1"></main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <!-- Interactive Cart Drawer -->
+  <div id="cart-drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="cart-drawer" class="cart-drawer" role="dialog" aria-modal="true" aria-label="سلة المشتريات" aria-hidden="true"></aside>
+
+  <!-- Live Search Overlay -->
+  <div id="search-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="البحث في المتجر" aria-hidden="true"></div>
+
+  <!-- PayPal Checkout Modal (for sandbox_mock interactive flow) -->
+  <div id="paypal-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="إتمام الدفع عبر PayPal" aria-hidden="true"></div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-nav-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-nav" class="mobile-nav" role="dialog" aria-modal="true" aria-label="القائمة الرئيسية" aria-hidden="true"></aside>
+
+  <!-- Toast notifications -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ord-f591def36c5e",
+    "orderNumber": "MDR-2026-1003",
+    "createdAt": "2026-12-30T11:00:12.194Z",
+    "updatedAt": "2026-12-30T11:01:55.527Z",
+    "status": "confirmed",
+    "customer": {
+      "fullName": "كريم حسن",
+      "email": "karim@example.com",
+      "phone": "+201012345678",
+      "country": "مصر",
+      "city": "الإسكندرية",
+      "address": "25 شارع الكورنيش",
+      "postalCode": "21500",
+      "notes": ""
+    },
+    "items": [
+      {
+        "productId": "prod-headphones",
+        "sku": "MDR-AUD-01",
+        "slug": "aura-wireless-headphones",
+        "name": "سماعة أورا اللاسلكية العازلة للضوضاء",
+        "image": "/images/headphones.jpg",
+        "variantId": "olive",
+        "variantLabel": "أخضر زيتوني مطفي",
+        "unitPrice": 189,
+        "quantity": 1,
+        "lineTotal": 189
+      }
+    ],
+    "shippingMethod": "standard",
+    "shippingMethodLabel": "شحن قياسي (3–5 أيام عمل)",
+    "promoCode": "MADAR10",
+    "pricing": {
+      "currency": "USD",
+      "subtotal": 189,
+      "discount": 18.9,
+      "shippingFee": 0,
+      "total": 170.1
+    },
+    "payment": {
+      "method": "paypal",
+      "provider": "paypal",
+      "mode": "sandbox_mock",
+      "status": "paid",
+      "paypalOrderId": "PAYPAL-MOCK-222FFF32",
+      "transactionId": "TXN-MDR-62FC59A8",
+      "paidAt": "2026-12-30T11:00:12.200Z",
+      "payerEmail": "karim@example.com"
+    }
+  },
+  {
+    "id": "ord-1001",
+    "orderNumber": "MDR-2026-1001",
+    "createdAt": "2026-12-24T14:20:00.000Z",
+    "updatedAt": "2026-12-28T09:15:00.000Z",
+    "status": "shipped",
+    "customer": {
+      "fullName": "أحمد السعيد",
+      "email": "ahmed.alsaeed@example.com",
+      "phone": "+201005551234",
+      "country": "مصر",
+      "city": "القاهرة",
+      "address": "14 شارع النيل، المعادي",
+      "postalCode": "11728",
+      "notes": "التوصيل بعد الساعة 4 مساءً إن أمكن"
+    },
+    "items": [
+      {
+        "productId": "prod-headphones",
+        "sku": "MDR-AUD-01",
+        "slug": "aura-wireless-headphones",
+        "name": "سماعة أورا اللاسلكية العازلة للضوضاء",
+        "image": "/images/headphones.jpg",
+        "variantLabel": "أخضر زيتوني مطفي",
+        "unitPrice": 189,
+        "quantity": 1,
+        "lineTotal": 189
+      },
+      {
+        "productId": "prod-notebook",
+        "sku": "MDR-CRY-06",
+        "slug": "sierra-leather-notebook",
+        "name": "دفتر سييرا الجلدي الفاخر",
+        "image": "/images/notebook.jpg",
+        "variantLabel": "كونياك (ورق منقّط)",
+        "unitPrice": 38,
+        "quantity": 1,
+        "lineTotal": 38
+      }
+    ],
+    "shippingMethod": "express",
+    "shippingMethodLabel": "شحن سريع (24–48 ساعة)",
+    "promoCode": "MADAR10",
+    "pricing": {
+      "currency": "USD",
+      "subtotal": 227,
+      "discount": 22.7,
+      "shippingFee": 20,
+      "total": 224.3
+    },
+    "payment": {
+      "method": "paypal",
+      "provider": "paypal",
+      "mode": "sandbox_mock",
+      "status": "paid",
+      "paypalOrderId": "PAYPAL-MOCK-8F4A21C9",
+      "transactionId": "TXN-MDR-8F4A21C9",
+      "paidAt": "2026-12-24T14:20:42.000Z"
+    }
+  },
+  {
+    "id": "ord-1002",
+    "orderNumber": "MDR-2026-1002",
+    "createdAt": "2026-12-29T10:05:00.000Z",
+    "updatedAt": "2026-12-29T16:40:00.000Z",
+    "status": "processing",
+    "customer": {
+      "fullName": "مريم العتيبي",
+      "email": "mariam.otaibi@example.com",
+      "phone": "+966505559876",
+      "country": "السعودية",
+      "city": "الرياض",
+      "address": "حي الياسمين، طريق أنس بن مالك، فيلا 28",
+      "postalCode": "13322",
+      "notes": ""
+    },
+    "items": [
+      {
+        "productId": "prod-coffee-kit",
+        "sku": "MDR-COF-04",
+        "slug": "v60-ceramic-coffee-kit",
+        "name": "طقم ترشيح القهوة السيراميكي المتكامل",
+        "image": "/images/coffee-kit.jpg",
+        "variantLabel": "سيراميك منقّط × فحمي",
+        "unitPrice": 128,
+        "quantity": 1,
+        "lineTotal": 128
+      }
+    ],
+    "shippingMethod": "standard",
+    "shippingMethodLabel": "شحن قياسي (3–5 أيام عمل)",
+    "promoCode": null,
+    "pricing": {
+      "currency": "USD",
+      "subtotal": 128,
+      "discount": 0,
+      "shippingFee": 0,
+      "total": 128
+    },
+    "payment": {
+      "method": "cod",
+      "provider": "cash_on_delivery",
+      "mode": "live",
+      "status": "pending",
+      "paypalOrderId": null,
+      "transactionId": null,
+      "paidAt": null
+    }
+  }
+]
